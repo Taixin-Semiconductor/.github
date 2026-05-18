@@ -1,0 +1,21 @@
+﻿name: SDK or driver package issue
+description: Report an issue with an SDK, driver, or release package.
+title: "[Package]: "
+labels: ["package"]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: Example: txw901-smac-linux-driver
+  - type: input
+    id: version
+    attributes:
+      label: Version or release tag
+      description: Example: v2.3.2-34583
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+    validations:
+      required: true

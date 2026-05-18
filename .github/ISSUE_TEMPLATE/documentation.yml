@@ -1,0 +1,16 @@
+﻿name: Documentation request
+description: Report a documentation issue or request a document update.
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Product or model
+      description: Example: TXW8301, TXW81x, TXW901
+  - type: textarea
+    id: issue
+    attributes:
+      label: What should be improved?
+    validations:
+      required: true
